@@ -1,0 +1,9 @@
+.
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/cleaned_customers.csv
+reports/*.png
+reports/*.csv
